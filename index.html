@@ -1092,7 +1092,7 @@
     (function () {
       const STORAGE_KEYS = {
         USER: 'glaadwin_ai_user_v1',
-        PROJECTS: 'glaadwin_ai_projects_v7',
+        PROJECTS: 'glaadwin_ai_projects_v8',
         WAITLIST: 'glaadwin_ai_waitlist_v1',
         WAITLIST_CLICKS: 'glaadwin_ai_waitlist_clicks_v1',
         DOWNLOADS: 'glaadwin_ai_downloads_v3',
@@ -1127,6 +1127,20 @@
           fileName: 'PlantDoctor-release.apk',
           fileSize: '5.2 MB',
           downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/PlantDoctor-release.apk',
+          downloads: 0,
+          hasLegalDetails: true
+        },
+        {
+          id: 'proj-plant-doctor-tablet',
+          title: 'Plant Doctor Tablet',
+          category: 'Android Apps',
+          status: 'Live',
+          version: 'v1.0.0-tablet-build.7',
+          description: 'Adaptive tablet edition of Plant Doctor (NavigationRail + 2-pane master-detail layout) sharing the exact same com.glaadwin.plantdoctor account, Firestore sync, Rust safety core, and Cloudflare Worker Gemini proxy.',
+          tags: ['Android', 'Tablet', 'APK', 'Kotlin', 'Rust'],
+          fileName: 'PlantDoctor-Tablet-release.apk',
+          fileSize: '5.3 MB',
+          downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/PlantDoctor-Tablet-release.apk',
           downloads: 0,
           hasLegalDetails: true
         },
@@ -2316,6 +2330,7 @@
           'terms': 'studio',
           'cookies': 'studio',
           'proj-plant-doctor': 'plant-doctor',
+          'proj-plant-doctor-tablet': 'plant-doctor',
           'proj-glaadwin-jarvis': 'jarvis',
           'proj-aura-weather': 'aura-weather',
           'plant-doctor': 'plant-doctor',
