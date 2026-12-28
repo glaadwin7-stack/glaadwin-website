@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Plant Doctor — Glaadwin AI</title>
+  <meta name="description" content="Download Plant Doctor Phone & Tablet APKs." />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #09090B;
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+    .subtle-grid {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+  </style>
+</head>
+<body class="min-h-dvh bg-[#09090B] text-zinc-100 antialiased subtle-grid">
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#09090B]/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="/" class="flex items-center gap-2.5 shrink-0">
+        <img src="/assets/logo.png" alt="Glaadwin AI logo" class="w-8 h-8 rounded-lg object-cover" />
+        <span class="font-semibold tracking-tight text-sm sm:text-base text-white">Glaadwin AI</span>
+      </a>
+      <nav class="flex items-center gap-4 text-xs sm:text-sm font-medium">
+        <a href="/" class="text-zinc-400 hover:text-white transition-colors">Home</a>
+        <a href="/download/" class="text-white font-semibold">Downloads</a>
+        <a href="/privacy/" class="text-zinc-400 hover:text-white transition-colors">Privacy</a>
+        <a href="/terms/" class="text-zinc-400 hover:text-white transition-colors">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    
+  <a href="/download/" class="text-xs font-mono text-zinc-400 hover:text-white">&larr; Back to Downloads Hub</a>
+  <div class="mt-4">
+    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Live &bull; Android 8.0+ (API 26–36)</span>
+    <h1 class="mt-3 text-3xl sm:text-4xl font-extrabold text-white">Plant Doctor</h1>
+    <p class="mt-3 text-sm sm:text-base text-zinc-400 max-w-2xl leading-relaxed">Native Kotlin + Jetpack Compose + Material 3 AI plant care app (<code class="font-mono">com.glaadwin.plantdoctor</code>) with CameraX 360° scan, Universal Maker Studio (Arduino, ESP32, Raspberry Pi), Rust safety core, and authenticated Cloudflare Worker Gemini proxy.</p>
+  </div>
+  <div class="mt-7 flex flex-wrap gap-3">
+    <a href="/downloads/PlantDoctor-release.apk" download="PlantDoctor-release.apk" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-white text-zinc-950 hover:bg-zinc-200 transition-colors">Download Phone APK (5.2 MB)</a>
+    <a href="/downloads/PlantDoctor-Tablet-release.apk" download="PlantDoctor-Tablet-release.apk" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold border border-white/15 bg-zinc-900 text-white hover:bg-zinc-800 transition-colors">Download Tablet APK (5.3 MB)</a>
+  </div>
+  <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 text-sm text-zinc-300">
+    <div class="p-6 rounded-2xl border border-white/10 bg-zinc-900/60 space-y-2">
+      <h2 class="text-base font-bold text-white">Phone &amp; Tablet Highlights</h2>
+      <ul class="list-disc pl-5 space-y-1 text-zinc-400">
+        <li>AI Plant Diagnosis via Cloudflare Worker (<code class="font-mono">GEMINI_API_KEY</code> never inside APK)</li>
+        <li>Universal Maker Studio: USB OTG Serial + local Wi-Fi HTTP/JSON</li>
+        <li>Zero-unsafe Rust core + Raspberry Pi HTTP agent + ESP32/ESP8266 C++ firmware</li>
+        <li>Tablet edition features NavigationRail + 2-pane master-detail UI</li>
+      </ul>
+    </div>
+    <div class="p-6 rounded-2xl border border-white/10 bg-zinc-900/60 space-y-2">
+      <h2 class="text-base font-bold text-white">Checksums &amp; Legal</h2>
+      <p class="text-[11px] font-mono text-zinc-400 break-all">Phone (v1.0.0-build.23): 296ef011e0746a47fc00fa229e75ec00483e393429063571ef19adc6c18f2776</p>
+      <p class="text-[11px] font-mono text-zinc-400 break-all">Tablet (v1.0.0-tablet-build.7): 815f6a3b68b65bc935e3d5855b375f4a69b08a86e67cc19b6aac0a9c6609fe6d</p>
+      <p class="pt-2 text-xs text-zinc-400">Read the full <a href="/privacy/" class="underline text-zinc-200">Privacy Policy</a> and <a href="/terms/" class="underline text-zinc-200">Terms &amp; Hardware Safety Disclaimer</a>.</p>
+    </div>
+  </div>
+
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#09090B] mt-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-zinc-200">Glaadwin AI</span>
+        <span>&bull;</span>
+        <span>Independent Software &amp; AI Studio</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="/" class="hover:text-zinc-300">Home</a>
+        <a href="/download/" class="hover:text-zinc-300">Downloads</a>
+        <a href="/apps/plant-doctor/" class="hover:text-zinc-300">Plant Doctor</a>
+        <a href="/apps/aura-weather/" class="hover:text-zinc-300">Aura Weather</a>
+        <a href="/apps/glaadwin-ai/" class="hover:text-zinc-300">Jarvis AI</a>
+        <a href="/privacy/" class="hover:text-zinc-300">Privacy Policy</a>
+        <a href="/terms/" class="hover:text-zinc-300">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

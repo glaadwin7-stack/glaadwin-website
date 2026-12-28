@@ -516,8 +516,10 @@
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-zinc-400">
         <a href="#projects" class="hover:text-slate-900 dark:hover:text-white transition-colors">Projects</a>
+        <a href="/download/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Downloads</a>
         <a id="heroWaitlistBtn" href="#waitlist" class="hover:text-slate-900 dark:hover:text-white transition-colors">Waiting List</a>
-        <a href="#process" class="hover:text-slate-900 dark:hover:text-white transition-colors">How It Works</a>
+        <a href="/privacy/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Privacy</a>
+        <a href="/terms/" class="hover:text-slate-900 dark:hover:text-white transition-colors">Terms</a>
       </nav>
 
       <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
@@ -562,8 +564,10 @@
     </div>
     <nav id="mobileNavMenu" class="hidden md:hidden border-t border-slate-200/80 dark:border-white/10 bg-white dark:bg-[#09090B] px-4 py-3 space-y-1 text-sm font-medium text-slate-700 dark:text-zinc-300">
       <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">Projects</a>
+      <a href="/download/" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">Downloads Hub</a>
       <a href="#waitlist" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">Waiting List</a>
-      <a href="#process" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">How It Works</a>
+      <a href="/privacy/" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">Privacy Policy</a>
+      <a href="/terms/" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/5">Terms of Service</a>
     </nav>
   </header>
 
@@ -829,11 +833,12 @@
         <span>Independent Software &amp; AI Studio</span>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <a href="/download/" class="hover:text-slate-800 dark:hover:text-zinc-300">Downloads</a>
         <a href="#projects" class="hover:text-slate-800 dark:hover:text-zinc-300">Projects</a>
         <a href="#waitlist" class="hover:text-slate-800 dark:hover:text-zinc-300">Waiting List</a>
         <button id="footerAuthBtn" type="button" class="hover:text-slate-800 dark:hover:text-zinc-300">Account</button>
-        <button type="button" data-legal="privacy" class="open-legal-btn hover:text-slate-800 dark:hover:text-zinc-300">Privacy Policy</button>
-        <button type="button" data-legal="terms" class="open-legal-btn hover:text-slate-800 dark:hover:text-zinc-300">Terms</button>
+        <a href="/privacy/" class="hover:text-slate-800 dark:hover:text-zinc-300">Privacy Policy</a>
+        <a href="/terms/" class="hover:text-slate-800 dark:hover:text-zinc-300">Terms</a>
         <button type="button" data-legal="cookies" class="open-legal-btn hover:text-slate-800 dark:hover:text-zinc-300">Cookies</button>
         <button id="deleteMyDataBtn" type="button" class="text-rose-600 dark:text-rose-400 hover:underline">Delete My Data</button>
       </div>
@@ -1082,7 +1087,7 @@
     (function () {
       const STORAGE_KEYS = {
         USER: 'glaadwin_ai_user_v1',
-        PROJECTS: 'glaadwin_ai_projects_v8',
+        PROJECTS: 'glaadwin_ai_projects_v9',
         WAITLIST: 'glaadwin_ai_waitlist_v1',
         WAITLIST_CLICKS: 'glaadwin_ai_waitlist_clicks_v1',
         DOWNLOADS: 'glaadwin_ai_downloads_v3',
@@ -1102,7 +1107,8 @@
           tags: ['Android', 'APK', 'Live'],
           fileName: 'aura-weather-v1.0.0.apk',
           fileSize: '2.0 MB',
-          downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/aura-weather-v1.0.0.apk',
+          downloadUrl: '/downloads/aura-weather-v1.0.0.apk',
+          pageUrl: '/apps/aura-weather/',
           downloads: 0,
           hasLegalDetails: true
         },
@@ -1116,7 +1122,8 @@
           tags: ['Android', 'APK', 'Kotlin', 'Rust', 'AI Diagnosis'],
           fileName: 'PlantDoctor-release.apk',
           fileSize: '5.2 MB',
-          downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/PlantDoctor-release.apk',
+          downloadUrl: '/downloads/PlantDoctor-release.apk',
+          pageUrl: '/apps/plant-doctor/',
           downloads: 0,
           hasLegalDetails: true
         },
@@ -1130,7 +1137,8 @@
           tags: ['Android', 'Tablet', 'APK', 'Kotlin', 'Rust'],
           fileName: 'PlantDoctor-Tablet-release.apk',
           fileSize: '5.3 MB',
-          downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/PlantDoctor-Tablet-release.apk',
+          downloadUrl: '/downloads/PlantDoctor-Tablet-release.apk',
+          pageUrl: '/apps/plant-doctor/',
           downloads: 0,
           hasLegalDetails: true
         },
@@ -1144,6 +1152,7 @@
           tags: ['Android', 'Voice AI', 'Offline Wake', 'Kotlin', 'Rust'],
           fileName: 'Key-Free Release Build Pending',
           fileSize: 'Android 8.0+',
+          pageUrl: '/apps/glaadwin-ai/',
           downloads: 0,
           hasLegalDetails: true
         }
@@ -2648,11 +2657,17 @@
             `<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-zinc-400 border border-slate-200/70 dark:border-white/10">${escapeHtml(t)}</span>`
           ).join('');
 
+          const hasRealUrl = typeof p.downloadUrl === 'string' && (/^\//.test(p.downloadUrl) || /^https:\/\//i.test(p.downloadUrl));
           const actionBtn = isLive
-            ? `<button data-download-id="${escapeHtml(p.id)}" type="button" class="download-btn w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Download APK ${p.fileSize ? '(' + escapeHtml(p.fileSize) + ')' : ''}</span>
-              </button>`
+            ? (hasRealUrl
+                ? `<a href="${escapeHtml(p.downloadUrl)}" download="${escapeHtml(p.fileName || '')}" data-download-link-id="${escapeHtml(p.id)}" class="download-link w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Download APK ${p.fileSize ? '(' + escapeHtml(p.fileSize) + ')' : ''}</span>
+                  </a>`
+                : `<button data-download-id="${escapeHtml(p.id)}" type="button" class="download-btn w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Download APK ${p.fileSize ? '(' + escapeHtml(p.fileSize) + ')' : ''}</span>
+                  </button>`)
             : isSecurityHold
               ? `<button type="button" disabled aria-disabled="true" class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold border border-sky-500/25 bg-sky-500/10 text-sky-700 dark:text-sky-300 opacity-85 cursor-not-allowed">
                   <span>Key-Free Release Build Pending</span>
@@ -2678,15 +2693,33 @@
                   <span>${p.fileName ? escapeHtml(p.fileName) : 'Coming Soon'}</span>
                 </div>
                 ${actionBtn}
-                ${p.hasLegalDetails ? `<button data-legal-id="${escapeHtml(p.id)}" type="button" class="app-legal-btn mt-2 w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-medium border border-slate-200 dark:border-white/10 text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">
-                  <span>Terms, Privacy &amp; Details</span>
-                </button>` : ''}
+                ${p.hasLegalDetails ? `<div class="mt-2 grid grid-cols-2 gap-1.5">
+                  ${p.pageUrl ? `<a href="${escapeHtml(p.pageUrl)}" class="inline-flex items-center justify-center px-2.5 py-1.5 rounded-lg text-[11px] font-medium border border-slate-200 dark:border-white/10 text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">App Page</a>` : ''}
+                  <button data-legal-id="${escapeHtml(p.id)}" type="button" class="app-legal-btn ${p.pageUrl ? '' : 'col-span-2'} inline-flex items-center justify-center px-2.5 py-1.5 rounded-lg text-[11px] font-medium border border-slate-200 dark:border-white/10 text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">
+                    <span>Terms &amp; Privacy</span>
+                  </button>
+                </div>` : ''}
               </div>
             </article>
           `;
         }).join('');
 
-        // Attach download handlers
+        // Track native direct APK download links without blocking the browser
+        grid.querySelectorAll('.download-link').forEach(link => {
+          link.addEventListener('click', () => {
+            const proj = projects.find(x => x.id === link.getAttribute('data-download-link-id'));
+            if (proj) {
+              proj.downloads = (proj.downloads || 0) + 1;
+              totalDownloads += 1;
+              safeWrite(STORAGE_KEYS.PROJECTS, projects);
+              safeWrite(STORAGE_KEYS.DOWNLOADS, totalDownloads);
+              renderStats();
+              showToast(`Starting download: ${proj.fileName}`);
+            }
+          });
+        });
+
+        // Attach fallback download handlers (for user-added local files)
         grid.querySelectorAll('.download-btn').forEach(btn => {
           btn.addEventListener('click', () => handleDownload(btn.getAttribute('data-download-id')));
         });
@@ -2719,7 +2752,7 @@
           blobUrl = sessionBlobs[proj.id];
         } else if (BUNDLED_FILES[proj.id]) {
           blobUrl = BUNDLED_FILES[proj.id];
-        } else if (proj.downloadUrl && /^https:\/\//i.test(proj.downloadUrl)) {
+        } else if (proj.downloadUrl && (/^\//.test(proj.downloadUrl) || /^https:\/\//i.test(proj.downloadUrl))) {
           blobUrl = proj.downloadUrl;
           isExternalUrl = true;
         } else if (proj.fileDataUrl) {
