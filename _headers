@@ -3,3 +3,33 @@
   Content-Disposition: attachment
   Cache-Control: public, max-age=86400
   X-Content-Type-Options: nosniff
+
+/downloads/*.exe
+  Content-Type: application/octet-stream
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
+/downloads/*.msi
+  Content-Type: application/x-msi
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
+/downloads/*.dmg
+  Content-Type: application/x-apple-diskimage
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
+/downloads/*.deb
+  Content-Type: application/vnd.debian.binary-package
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
+/downloads/*.rpm
+  Content-Type: application/x-rpm
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff

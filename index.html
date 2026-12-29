@@ -1087,7 +1087,7 @@
     (function () {
       const STORAGE_KEYS = {
         USER: 'glaadwin_ai_user_v1',
-        PROJECTS: 'glaadwin_ai_projects_v9',
+        PROJECTS: 'glaadwin_ai_projects_v10',
         WAITLIST: 'glaadwin_ai_waitlist_v1',
         WAITLIST_CLICKS: 'glaadwin_ai_waitlist_clicks_v1',
         DOWNLOADS: 'glaadwin_ai_downloads_v3',
@@ -1146,14 +1146,38 @@
           id: 'proj-glaadwin-jarvis',
           title: 'Glaadwin AI (Jarvis)',
           category: 'Android Apps',
-          status: 'Security Update',
+          status: 'Live',
           version: 'v2.10.1',
-          description: 'Native Kotlin + Compose + Rust voice assistant (com.glaadwin.company) featuring 100% offline wake-word detection, floating copilot overlay, and device shortcuts. Public APK held until AI/voice API keys are moved behind the server proxy.',
-          tags: ['Android', 'Voice AI', 'Offline Wake', 'Kotlin', 'Rust'],
-          fileName: 'Key-Free Release Build Pending',
-          fileSize: 'Android 8.0+',
+          description: 'Native Kotlin + Compose + Rust voice assistant (com.glaadwin.company) featuring 100% offline wake-word detection, floating copilot overlay, and device shortcuts. Key-free public APK build — runs offline or with your own API keys.',
+          tags: ['Android', 'APK', 'Voice AI', 'Offline Wake', 'Kotlin'],
+          fileName: 'glaadwin-ai-public.apk',
+          fileSize: '74.5 MB',
+          downloadUrl: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/glaadwin-ai-public.apk',
           pageUrl: '/apps/glaadwin-ai/',
           downloads: 0,
+          hasLegalDetails: true
+        },
+        {
+          id: 'proj-glaadwin-desktop',
+          title: 'Glaadwin AI Desktop',
+          category: 'AI Tools',
+          status: 'Live',
+          version: 'v1.2.0',
+          description: 'Native Windows (.exe/.msi), macOS (.dmg), and Linux (.deb/.rpm/.AppImage) desktop assistant built with Tauri 2 + Rust + React. Key-free public build with offline math, timers, launcher, voice input & bring-your-own Gemini key.',
+          tags: ['Windows', 'macOS', 'Linux', 'Tauri', 'Rust'],
+          fileName: 'All Desktop Installers (v1.2.0)',
+          fileSize: 'Win/Mac/Linux',
+          downloadUrl: '/downloads/Glaadwin.AI_1.2.0_x64-setup.exe',
+          pageUrl: '/apps/desktop/',
+          downloads: 0,
+          extraDownloads: [
+            { label: 'Win .exe', url: '/downloads/Glaadwin.AI_1.2.0_x64-setup.exe', file: 'Glaadwin.AI_1.2.0_x64-setup.exe' },
+            { label: 'Win .msi', url: '/downloads/Glaadwin.AI_1.2.0_x64_en-US.msi', file: 'Glaadwin.AI_1.2.0_x64_en-US.msi' },
+            { label: 'macOS .dmg', url: '/downloads/Glaadwin.AI_1.2.0_aarch64.dmg', file: 'Glaadwin.AI_1.2.0_aarch64.dmg' },
+            { label: 'Linux .deb', url: '/downloads/Glaadwin.AI_1.2.0_amd64.deb', file: 'Glaadwin.AI_1.2.0_amd64.deb' },
+            { label: 'Linux .rpm', url: '/downloads/Glaadwin.AI-1.2.0-1.x86_64.rpm', file: 'Glaadwin.AI-1.2.0-1.x86_64.rpm' },
+            { label: 'AppImage', url: 'https://github.com/glaadwin7-stack/glaadwin-website/releases/download/v1.0.0-apps/Glaadwin.AI_1.2.0_amd64.AppImage', file: 'Glaadwin.AI_1.2.0_amd64.AppImage' }
+          ],
           hasLegalDetails: true
         }
       ];
@@ -2331,6 +2355,7 @@
           'proj-plant-doctor': 'plant-doctor',
           'proj-plant-doctor-tablet': 'plant-doctor',
           'proj-glaadwin-jarvis': 'jarvis',
+          'proj-glaadwin-desktop': 'jarvis',
           'proj-aura-weather': 'aura-weather',
           'plant-doctor': 'plant-doctor',
           'jarvis': 'jarvis',
@@ -2659,7 +2684,9 @@
 
           const hasRealUrl = typeof p.downloadUrl === 'string' && (/^\//.test(p.downloadUrl) || /^https:\/\//i.test(p.downloadUrl));
           const actionBtn = isLive
-            ? (hasRealUrl
+            ? (Array.isArray(p.extraDownloads) && p.extraDownloads.length > 0
+                ? `<div class="grid grid-cols-3 gap-1.5">${p.extraDownloads.map(d => `<a href="${escapeHtml(d.url)}" download="${escapeHtml(d.file)}" data-download-link-id="${escapeHtml(p.id)}" class="download-link inline-flex items-center justify-center px-2 py-1.5 rounded-lg text-[11px] font-semibold bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors">${escapeHtml(d.label)}</a>`).join('')}</div>`
+                : hasRealUrl
                 ? `<a href="${escapeHtml(p.downloadUrl)}" download="${escapeHtml(p.fileName || '')}" data-download-link-id="${escapeHtml(p.id)}" class="download-link w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-colors">
                     <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     <span>Download APK ${p.fileSize ? '(' + escapeHtml(p.fileSize) + ')' : ''}</span>
